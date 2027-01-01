@@ -56,8 +56,8 @@
 
         <!-- Spring Boot BOM manages Spring, Jackson, Kafka, Micrometer, Logback, JUnit,
              Mockito, AssertJ, Testcontainers and the PostgreSQL driver. -->
-        <spring-boot.version>4.1.2</spring-boot.version>
-        <opentelemetry.version>1.67.0</opentelemetry.version>
+        <spring-boot.version>4.2.0</spring-boot.version>
+        <opentelemetry.version>1.68.0</opentelemetry.version>
 
         <mockwebserver.version>5.5.1</mockwebserver.version>
 
